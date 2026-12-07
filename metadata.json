@@ -1,0 +1,6 @@
+{
+  "name": "TileCal",
+  "description": "Displays the live date, month, and calendar details directly in an Android Quick Settings tile with instant calendar access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

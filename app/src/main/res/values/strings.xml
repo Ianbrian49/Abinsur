@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TileCal</string>
+    <string name="tile_default_label">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_tile_studio">Quick Tile</string>
+    <string name="action_add_tile">Add Tile to Quick Settings</string>
+    <string name="action_refresh_tile">Sync Tile Now</string>
+    <string name="action_open_system_calendar">Open Calendar App</string>
+    <string name="action_new_event">New Event</string>
+    <string name="action_connect_calendar">Show Device Events</string>
+    <string name="action_how_to_add">How to add manually</string>
+    <string name="tile_added_success">TileCal added to your Quick Settings panel.</string>
+    <string name="tile_already_added">TileCal is already in your Quick Settings panel.</string>
+    <string name="tile_add_declined">Tile was not added. You can add it anytime from Quick Settings edit mode.</string>
+    <string name="tile_add_unavailable">Tap the edit (pencil) icon in your Quick Settings shade and drag TileCal into active tiles.</string>
+    <string name="no_calendar_app_found">No external calendar app is installed on this device.</string>
+</resources>
